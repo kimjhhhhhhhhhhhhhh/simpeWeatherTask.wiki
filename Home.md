@@ -2,7 +2,7 @@ Welcome to the study wiki!
 ----
 # GPT AI기반 날씨알리미 
 
-#About Project
+# About Project
 GPT AI기반 날씨알리미는 kimjhhhhhhhhhhhhhh과 tkdgur7234 같이 작업한
 2024 오픈소스소프트웨어 팀프로젝트입니다.
 
