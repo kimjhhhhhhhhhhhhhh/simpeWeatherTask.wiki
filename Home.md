@@ -1,4 +1,4 @@
-Welcome to the study wiki!
+
 ----
 # GPT 기반 날씨알리미 
 
