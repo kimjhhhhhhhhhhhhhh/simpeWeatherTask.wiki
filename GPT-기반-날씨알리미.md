@@ -18,14 +18,15 @@ GPT 기반 날씨알리미는 kimjhhhhhhhhhhhhhh과 tkdgur7234 2인 기획 및 �
 * 주간, 월간 날씨 예보 
 * 다국어(영어 가능)
 
+# 배포본
+https://weather-task-zeta.vercel.app/
+
 
 # 결과물
 다음과 같이 OpenWeatherMap API와 GPT를 이용하여 웹페이지를 구현하고
 다양한 기능을 웹페이지에 구현하였고 배포를 했습니다.
 ![image](https://github.com/kimjhhhhhhhhhhhhhh/simpeWeatherTask/assets/162940319/1ead9285-1430-48de-9427-de956d719675)
 ![image](https://github.com/kimjhhhhhhhhhhhhhh/simpeWeatherTask/assets/162940319/fe1b3a93-ce74-49a8-90d0-1d56d1a2f432)
-# 배포본
-https://weather-task-zeta.vercel.app/
 
 
 
