@@ -24,7 +24,8 @@ GPT 기반 날씨알리미는 kimjhhhhhhhhhhhhhh과 tkdgur7234 2인 기획 및 �
 다양한 기능을 웹페이지에 구현하였고 배포를 했습니다.
 ![image](https://github.com/kimjhhhhhhhhhhhhhh/simpeWeatherTask/assets/162940319/1ead9285-1430-48de-9427-de956d719675)
 ![image](https://github.com/kimjhhhhhhhhhhhhhh/simpeWeatherTask/assets/162940319/fe1b3a93-ce74-49a8-90d0-1d56d1a2f432)
-
+# 배포본
+https://weather-task-zeta.vercel.app/
 
 
 
