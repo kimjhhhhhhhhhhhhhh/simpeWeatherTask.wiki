@@ -1,6 +1,7 @@
 Welcome to the study wiki!
 ----
-# 프로젝트
+#GPT AI기반 날씨알리미 
+
 ## 커밋
 ### 커밋 시기
 커밋은 언제하는지 적어봅시다.
