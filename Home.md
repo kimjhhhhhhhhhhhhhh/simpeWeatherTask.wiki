@@ -2,9 +2,10 @@ Welcome to the study wiki!
 ----
 # GPT AI기반 날씨알리미 
 
-## 커밋
-### 커밋 시기
-커밋은 언제하는지 적어봅시다.
+#About Project
+GPT AI기반 날씨알리미는 kimjhhhhhhhhhhhhhh과 tkdgur7234 같이 작업한
+2024 오픈소스소프트웨어 팀프로젝트입니다.
+
 ### 커밋 메시지 컨벤션
 ## 브랜칭
 브랜칭은 어떻게 할까요
