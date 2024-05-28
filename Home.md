@@ -1,6 +1,6 @@
 Welcome to the study wiki!
 ----
-#GPT AI기반 날씨알리미 
+# GPT AI기반 날씨알리미 
 
 ## 커밋
 ### 커밋 시기
